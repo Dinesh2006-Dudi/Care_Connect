@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* SAME BACKGROUND */
+body{
+  background:url("Background.jpeg") no-repeat center/cover;
+  font-family:Arial;
+}
+
+/* Container */
+.dashboard-box{
+  width:70%;
+  margin:60px auto;
+  background:rgba(255,255,255,0.9);
+  padding:30px;
+  border-radius:15px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+/* Appointment Card */
+.appointment-card{
+  background:white;
+  padding:15px;
+  margin:15px 0;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="dashboard-box">
+
+<h2>My Appointments</h2>
+
+<div id="patientDashboardList"></div>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1050 @@
+]/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+/* ===============================
+   GLOBAL BACKGROUND IMAGE
+================================ */
+body {
+  background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("Background.jpeg") center center / cover no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: white;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.top-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 12px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.nav-logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+/* MENU */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #2563eb;
+}
+
+/* LOGIN BUTTON */
+.nav-btn {
+  background: linear-gradient(135deg,#0ea5e9,#6366f1);
+  color: white;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px; /* navbar space */
+}
+
+.hero-content {
+  padding-left: 80px;
+}
+
+.hero h2 {
+  font-size: 52px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary-btn {
+  background: white;
+  color: #0ea5e9;
+  margin-right: 15px;
+}
+
+.outline-btn {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.primary-btn:hover,
+.outline-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   FEATURES SECTION
+================================ */
+.features {
+  padding: 80px;
+  background: white;
+  color: #111827;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+
+  /* Attractive border */
+  border: 2px solid #e2e8f0;
+
+  /* Soft shadow */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+.card:hover {
+  border-color: #38bdf8;   /* sky blue border */
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+.card span {
+  font-size: 40px;
+}
+
+.card h3 {
+  margin: 15px 0;
+  color: #0ea5e9;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* ===============================
+   LOGIN & REGISTER PAGE
+================================ */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.login-card {
+  width: 380px;
+  padding: 35px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+}
+
+.login-card input,
+.login-card select,
+.login-card button {
+  width: 100%;
+  height: 50px;            
+  padding: 0 15px;        
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+.login-card button {
+ 
+  background: linear-gradient(135deg,#00e5ff,#2979ff);
+  color: white;
+
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  transform: scale(1.05);
+}
+.login-card select{
+appearance: none;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .features {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    padding-left: 30px;
+  }
+
+  .nav-menu {
+    display: none;
+  }
+}
+/* ===============================
+   PATIENT DASHBOARD
+================================ */
+
+.patient-container {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  padding-top: 120px;
+}
+
+.dashboard-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.patient-menu {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.patient-menu button {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg,#0ea5e9,#6366f1);
+  color: white;
+  cursor: pointer;
+}
+
+.glass-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.glass-card input,
+.glass-card select,
+.glass-card textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  background: linear-gradient(135deg,#00e5ff,#2979ff);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Popup */
+.popup-success {
+  margin-top: 15px;
+  background: #22c55e;
+  padding: 12px;
+  text-align: center;
+  border-radius: 10px;
+  display: none;
+  font-weight: bold;
+}
+#doctorList li {
+  background: #f1f5f9;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* Patient doctor list */
+#availableDoctors {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.patient-doctor-item {
+  background: #ffffff;
+  color: #000000;   /* BLACK TEXT */
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+/* =========================================
+   RECEPTIONIST DASHBOARD CLEAN LAYOUT
+========================================= */
+
+
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 240px;
+  height: 100vh;
+  background: #1f2937;
+  padding: 35px 20px;
+  color: white;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  font-size: 22px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  color: #cbd5e1;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Hover */
+.sidebar a:hover {
+  background: #374151;
+  color: white;
+}
+
+/* Active Menu */
+.sidebar a.active {
+  background: #111827;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 240px;
+  padding: 50px;
+  min-height: 100vh;
+  background: rgba(255,255,255,0.95);
+  display: block;
+}
+
+/* Card */
+.main-content .card {
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 850px;
+
+}
+
+/* Add Doctor Title */
+.card h2 {
+  color: #111827;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.card input {
+  padding: 10px;
+  margin-right: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  width: 180px;
+}
+
+.card button {
+  padding: 10px 18px;
+  background: #1f2937;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #111827;
+}
+
+/* Doctor List */
+#doctorList {
+  list-style: none;
+  padding: 0;
+}
+
+#doctorList li {
+  background: #ffffff;
+  color: #000000;  /* BLACK DOCTOR NAMES */
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Delete button */
+#doctorList button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#doctorList button:hover {
+  background: #dc2626;
+}
+
+/* Booking List */
+#bookingList {
+  list-style: none;
+  padding: 0;
+}
+
+#bookingList li {
+  background: #ffffff;
+  color: #000000;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+/* ===============================
+   REGISTER LINK COLOR
+================================ */
+
+.register-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: white;
+}
+
+.register-link {
+  color: #38bdf8;   /* SKY BLUE */
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.register-link:hover {
+  color: #0ea5e9;
+  text-decoration: underline;
+}
+#doctorAppointments li {
+  background: white;
+  color: black;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+#doctorAppointments button{
+  margin-left:8px;
+  padding:6px 12px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+#doctorAppointments button:first-child{
+  background:#22c55e;
+  color:white;
+}
+
+#doctorAppointments button:last-child{
+  background:#ef4444;
+  color:white;
+}
+/* ===============================
+   DOCTOR HOME CARDS
+================================ */
+
+.doctor-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.doctor-card{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+  transition:.3s;
+}
+
+.doctor-card:hover{
+  transform:translateY(-6px);
+}
+
+.doctor-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.doctor-info{
+  padding:15px;
+  color:black;
+}
+
+.doctor-info h3{
+  margin-bottom:5px;
+}
+
+.specialization{
+  color:#2563eb;
+  font-weight:600;
+}
+
+.book-btn{
+  margin-top:10px;
+  width:100%;
+  padding:10px;
+  background:#0ea5e9;
+  border:none;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.book-btn:hover{
+  background:#0284c7;
+}
+
+/* =====================================================
+   HOME PAGE DOCTOR CARDS DESIGN
+===================================================== */
+
+#homeDoctorList{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:25px;
+  margin-top:30px;
+}
+
+/* Doctor Card */
+.doctor-card{
+  width:350px;
+  background:rgba(255,255,255,0.9);
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+  transition:0.3s;
+  text-align:center;
+}
+
+/* Hover Effect */
+.doctor-card:hover{
+  transform:translateY(-5px);
+}
+
+.doctor-card img{
+  width:100%;
+  height:260px;
+
+  /* FIX IMAGE DISPLAY */
+  object-fit:cover;  
+  object-position:top;  
+
+  background:#f1f5f9;
+  padding:0;
+
+  display:block;
+}
+/* Doctor Details */
+.doctor-info{
+  padding:15px;
+}
+
+.doctor-info h3{
+  margin-bottom:5px;
+  color:#111827;
+}
+
+.specialization{
+  color:#0ea5e9;
+  font-weight:600;
+  margin-bottom:5px;
+}
+
+/* Book Button */
+.book-btn{
+  margin-top:10px;
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  background:linear-gradient(135deg,#00e5ff,#2979ff);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.book-btn:hover{
+  transform:scale(1.05);
+}
+/* ===============================
+   NAVBAR LOGO DESIGN
+================================ */
+
+.nav-logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.nav-logo img{
+  width:45px;
+  height:45px;
+  object-fit:contain;
+}
+
+/* MediCare Text */
+.logo-text{
+  font-size:24px;
+  font-weight:700;
+  color:#38bdf8;   /* SKY BLUE */
+  letter-spacing:1px;
+}
+/* ======================================
+   PATIENT DASHBOARD FINAL FIX
+====================================== */
+
+/* Prevent receptionist layout affecting patient dashboard */
+body:not(.receptionist-page) .sidebar{
+display:none;
+}
+
+body:not(.receptionist-page) .main-content{
+margin-left:0;
+background:transparent;
+}
+
+/* Patient Dashboard Container */
+.dashboard-box{
+width:90%;
+max-width:700px;
+margin:120px auto;
+padding:30px;
+
+background:rgba(255,255,255,0.95);
+border-radius:15px;
+
+box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* Appointment Cards Visibility */
+#patientDashboardList{
+margin-top:20px;
+}
+
+.appointment-card{
+background:white;
+color:black;
+padding:18px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 6px 18px rgba(0,0,0,0.25);
+}
+.appointment-card{
+background:white;
+color:black;  
+padding:18px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 6px 18px rgba(0,0,0,0.25);
+}
+
+.appointment-card h3{
+color:#111827;
+margin-bottom:8px;
+}
+.dashboard-box h2{
+color:black;
+}
+.appointment-card{
+color:black !important;
+}
+
+.appointment-card p{
+color:black;
+}
+/* Home doctors grid */
+
+#homeDoctorList{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+max-width:900px;
+margin:auto;
+justify-items:center;
+}
+.doctor-card{
+width:320px;
+}
+/* ===============================
+   DOCTOR GRID CENTER
+================================ */
+
+#homeDoctorList{
+display:grid;
+grid-template-columns:repeat(2,320px);
+gap:40px;
+justify-content:center;
+margin:40px auto;
+padding:20px;
+background:transparent;
+}
+
+/* ===============================
+   DOCTOR CARD GLASS EFFECT
+================================ */
+
+.doctor-card{
+width:320px;
+border-radius:20px;
+overflow:hidden;
+
+/* glass effect */
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+-webkit-backdrop-filter:blur(12px);
+
+box-shadow:0 15px 35px rgba(0,0,0,0.35);
+
+padding:15px;
+transition:0.3s;
+}
+
+/* hover animation */
+
+.doctor-card:hover{
+transform:translateY(-8px);
+}
+
+
+/* doctor image */
+
+.doctor-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+}
+
+
+/* doctor info */
+
+.doctor-info{
+text-align:center;
+color:black;
+margin-top:10px;
+}
+
+
+/* button */
+
+.book-btn{
+margin-top:10px;
+width:100%;
+padding:10px;
+border:none;
+border-radius:10px;
+background:linear-gradient(135deg,#00e5ff,#2979ff);
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+/* Remove big glass panel behind doctors */
+
+#doctorsSection,
+.doctors-section,
+.doctor-section{
+background:transparent !important;
+backdrop-filter:none !important;
+box-shadow:none !important;
+}
+/* Emergency actions buttons */
+
+.emergency-actions{
+display:flex;
+gap:15px;
+margin-top:15px;
+flex-wrap:wrap;
+}
+
+.emergency-actions button{
+flex:1;
+padding:12px;
+border:none;
+border-radius:10px;
+background:linear-gradient(135deg,#00e5ff,#2979ff);
+color:white;
+cursor:pointer;
+font-weight:bold;
+}
+
+.emergency-actions button:hover{
+transform:scale(1.05);
+}
+
+/* Emergency tips */
+
+.emergency-tips{
+margin-top:10px;
+padding-left:20px;
+}
+
+.emergency-tips li{
+margin-bottom:8px;
+}
+/* Emergency layout */
+
+.emergency-grid{
+display:grid;
+grid-template-columns:repeat(2,420px);
+gap:50px;
+justify-content:center;
+margin-top:40px;
+}
+/* First aid tips */
+
+.emergency-tips{
+padding-left:20px;
+}
+
+.emergency-tips li{
+margin-bottom:12px;
+}
+
+/* Mobile responsive */
+
+@media(max-width:768px){
+.emergency-grid{
+grid-template-columns:1fr;
+}
+}
+
+.emergency-grid .glass-card h3{
+color:#38bdf8;
+}
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  max-width: 600px;
+  line-height: 1.6;
+} 
+textarea{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:none;
+margin-bottom:12px;
+height:100px;
+}
+
+
+.glass-card h3{
+color:#38bdf8;
+}
+/* Contact success popup */
+
+.success-popup{
+display:none;
+background:#22c55e;
+color:white;
+padding:12px;
+text-align:center;
+border-radius:10px;
+margin-bottom:15px;
+font-weight:bold;
+}
+.dashboard-container{
+display: flex;
+height: 100vh;
+}
+
+/* ===== DOCTOR MODULE FINAL FIX ===== */
+
+.doctor-layout{
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.doctor-sidebar{
+  width: 250px;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+/* Sidebar buttons */
+.doctor-sidebar button{
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #0ea5e9;
+  color: white;
+  cursor: pointer;
+}
+
+.doctor-sidebar button:hover{
+  background: #0284c7;
+}
+
+/* Main content */
+.doctor-main{
+  flex: 1;
+  padding: 20px;
+}
+
+/* Appointment cards */
+#doctorAppointments li{
+  list-style: none;
+  background: #f1f5f9;
+  margin-bottom: 12px;
+  padding: 15px;
+  border-radius: 10px;
+}
+.glass-card{
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 20px;
+}
+.main-content{
+  width: 100%;
+}
+#doctorList li{
+  font-size: 16px;
+  padding: 15px;
+}
+/* ===== BOOK APPOINTMENT INPUT FIX ===== */
+
+.glass-card input,
+.glass-card select,
+.glass-card textarea{
+  width: 100%;
+  height: 45px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Fix textarea height separately */
+.glass-card textarea{
+  height: 100px;
+  resize: none;
+}
+.menu-btn{
+  padding: 10px;
+  cursor: pointer;
+}
+
+.menu-btn.active{
+  background: black;
+  color: white;
+}
+html, body {
+  height: auto;
+  min-height: 100%;
+}
+
+.dashboard-container {
+  min-height: 100vh;
+}
+ .main-content{
+ padding: 50px;
+min-height: 100vh;
+}

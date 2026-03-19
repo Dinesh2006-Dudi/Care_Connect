@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Login</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+  <div class="login-wrapper">
+    <div class="login-card">
+
+      <h1>Welcome Back</h1>
+      
+
+      <form onsubmit="loginUser(event)">
+
+        <input 
+          type="email" 
+          id="email" 
+          placeholder="Enter your Gmail" 
+          required
+        >
+
+        <input 
+          type="password" 
+          id="password" 
+          placeholder="Enter your password" 
+          required
+        >
+
+        <select id="role" required>
+          <option value="">Select Role</option>
+          <option value="Receptionist">Receptionist</option>
+          <option value="Doctor">Doctor</option>
+    
+          <option value="Patient">Patient</option>
+        </select>
+
+        <!--  Login Button -->
+        <button type="submit">Login</button>
+
+      </form>
+
+      <!--  Register Link -->
+      <p class="register-text">
+        New user?
+        <a href="register.html" class="register-link"># Register</a>
+      </p>
+
+    </div>
+  </div>
+
+<script src="main.js"></script>
+</body>
+</html>

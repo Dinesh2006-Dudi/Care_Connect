@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Doctor Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="doctor-layout">
+
+  <!-- SIDEBAR -->
+  <div class="doctor-sidebar">
+    <h2>Doctor Panel</h2>
+
+    <button onclick="loadDoctorAppointments('All')">All</button>
+    <button onclick="loadDoctorAppointments('Pending')">Pending</button>
+    <button onclick="loadDoctorAppointments('Completed')">Completed</button>
+    <button onclick="loadDoctorAppointments('Cancelled')">Cancelled</button>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="doctor-main">
+    <h2>Patient Appointments</h2>
+    <ul id="doctorAppointments"></ul>
+  </div>
+
+</div>
+
+<script src="main.js"></script>
+
+<script>
+window.onload = function(){
+  loadDoctorAppointments("All");
+}
+</script>
+
+</body>

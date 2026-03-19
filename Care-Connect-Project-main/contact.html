@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+<div class="patient-container">
+
+<h1 class="dashboard-title">Contact Care Connect</h1>
+
+<div class="glass-card">
+
+<h3>Hospital Address</h3>
+<p>Care Connect Hospital</p>
+<p>MG Road, Guntur</p>
+<p>Andhra Pradesh, India</p>
+
+<br>
+
+<h3>Contact Details</h3>
+<p><b>Phone:</b> +91 9876543210</p>
+<p><b>Email:</b> careconnect@gmail.com</p>
+
+<br>
+
+<h3>Working Hours</h3>
+<p>Monday – Saturday : 9 AM – 10 PM</p>
+<p>Sunday : Emergency Services Only</p>
+
+<br>
+
+<h3>Send Message</h3>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<div id="successMsg" class="success-popup">
+Message sent successfully!
+</div>
+
+<button class="btn-primary" onclick="sendMessage()">
+Send Message
+</button>
+
+</div>
+
+</div>
+<script>
+function sendMessage(){
+
+document.getElementById("successMsg").style.display="block";
+
+setTimeout(function(){
+document.getElementById("successMsg").style.display="none";
+},3000);
+
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+  <div class="login-card">
+    <h1>Create Account</h1>
+   
+
+    <form onsubmit="registerUser(event)">
+
+      <input type="text" id="regName" placeholder="Full Name" required />
+      <input type="email" id="regEmail" placeholder="Email" required />
+      <input type="password" id="regPassword" placeholder="Password" required />
+
+      <select id="regRole" required>
+        <option value="">Select Role</option>
+        <option value="Patient">Patient</option>
+        <option value="Doctor">Doctor</option>
+      </select>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p class="register-text">
+      Already have account?
+      <a href="login.html" class="register-link">Login</a>
+    </p>
+
+  </div>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patient Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+<div class="patient-container">
+
+  <h1 class="dashboard-title">Patient Dashboard</h1>
+
+  <div class="patient-menu">
+    <button onclick="showPatientSection('bookSection')">Book Appointment</button>
+    <button onclick="showPatientSection('historySection')">Appointment History</button>
+    <button onclick="showPatientSection('doctorSection')">Doctors</button>
+  </div>
+
+  <!-- BOOK APPOINTMENT -->
+  <div id="bookSection" class="patient-section">
+    <div class="glass-card">
+      <h2>Book Appointment</h2>
+
+      <form onsubmit="bookAppointment(event)">
+        <input type="text" id="patientName" placeholder="Your Name" required>
+
+        <select id="doctorSelect" required>
+          <option value="">Select Doctor</option>
+        </select>
+
+        <textarea id="problem" placeholder="Describe your problem" required></textarea>
+
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+
+        <button type="submit" class="btn-primary">Book Appointment</button>
+      </form>
+
+      <div id="popupMessage" class="popup-success"></div>
+    </div>
+  </div>
+
+  <!-- HISTORY -->
+  <div id="historySection" class="patient-section" style="display:none;">
+    <div class="glass-card">
+      <h2>Appointment History</h2>
+      <ul id="appointmentsList"></ul>
+    </div>
+  </div>
+
+  <!-- DOCTORS -->
+
+<div id="doctorSection" class="patient-section" style="display:none;">
+  <div class="glass-card">
+    <h2>Available Doctors</h2>
+    <ul id="availableDoctors"></ul>
+  </div>
+</div>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Premium Hospital Navbar ===== -->
+<header class="top-nav">
+  <div class="nav-container">
+
+   <div class="nav-logo">
+    <img src="logo.jpeg" alt="Hospital Logo">
+    <h2 class="logo-text">Care Connect</h2>
+</div>
+
+    <ul class="nav-menu">
+  <li><a href="#" class="active">Home</a></li>
+  <li><a href="doctors.html">Doctors</a></li>
+  <a href="patientDashboard.html">My Dashboard</a>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+
+<a href="login.html" class="nav-btn">Login</a>
+
+  </div>
+</header>
+
+<!-- ===== Hero Section ===== -->
+<section class="hero">
+  <div class="hero-content">
+    <font color="white"><h2>Caring for Life, <br>Every Moment</h2></font>
+    <p>Experience seamless healthcare with smart appointment booking, expert consultations, and personalized care — all in one platform.</p>
+
+    <div class="hero-buttons">
+      <button class="btn primary-btn"
+onclick="window.location.href='login.html'">
+Book Appointment
+</button>
+      <button class="btn outline-btn"
+onclick="window.location.href='doctors.html'">
+Find Doctor
+</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Features ===== -->
+<section class="features">
+  <div class="card" onclick="window.location.href='doctors.html'" style="cursor:pointer;">
+  <span>🩺</span>
+  <h3>Expert Doctors</h3>
+  <p>Highly qualified & experienced professionals</p>
+</div>
+
+ <div class="card" onclick="window.location.href='login.html'" style="cursor:pointer;">
+  <span>📅</span>
+  <h3>Online Booking</h3>
+  <p>Book appointments anytime, anywhere</p>
+</div>
+  <div class="card" onclick="window.location.href='medicalRecords.html'" style="cursor:pointer;">
+  <span>📂</span>
+  <h3>Medical Records</h3>
+  <p>Secure digital patient data management</p>
+</div>
+
+  <div class="card" onclick="window.location.href='emergency.html'" style="cursor:pointer;">
+  <span>🚑</span>
+  <h3>24/7 Emergency</h3>
+  <p>Emergency services always available</p>
+</div>
+
+</section>
+<!-- Doctor List Section -->
+<section id="homeDoctorSection" style="display:none; padding:60px;">
+
+<h2 style="text-align:center; color:white; margin-bottom:40px;">
+Our Doctors
+</h2>
+
+<div id="homeDoctorList" class="doctor-grid"></div>
+
+</section>
+
+
+<script src="main.js"></script>
+</body>
+</html>

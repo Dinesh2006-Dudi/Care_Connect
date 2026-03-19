@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Receptionist Panel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="receptionist-page">
+
+<div class="dashboard-container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+  <h2>Receptionist</h2>
+
+  <p class="menu-btn" onclick="setActive(this); showSection('addDoctorSection')">
+    Add Doctor
+  </p>
+
+  <p class="menu-btn" onclick="setActive(this); showSection('doctorListSection')">
+    Doctors List
+  </p>
+
+  <p class="menu-btn" onclick="setActive(this); showSection('bookingsSection')">
+    Patient Bookings
+  </p>
+
+  <p class="menu-btn" onclick="setActive(this); showSection('graphSection')">
+    Daily Booking Graph
+  </p>
+
+</div>
+
+  <!-- Right Content -->
+  <div class="main-content">
+
+    <!-- ADD DOCTOR -->
+    <div id="addDoctorSection" class="panel-section">
+      <div class="card">
+        <h2>Add Doctor</h2>
+
+        <form onsubmit="addDoctor(event)">
+          <input type="text" id="docName" placeholder="Doctor Name" required>
+          <input type="text" id="docSpecialization" placeholder="Specialization" required>
+          <input type="text" id="docTimings" placeholder="Timings (9AM - 5PM)" required>
+          <button type="submit">Add Doctor</button>
+        </form>
+
+        <p id="doctorSuccess" style="color:green; margin-top:10px;"></p>
+      </div>
+    </div>
+
+    <!-- DOCTOR LIST -->
+    <div id="doctorListSection" class="panel-section" style="display:none;">
+      <div class="card">
+        <h2>Doctors List</h2>
+        <ul id="doctorList"></ul>
+      </div>
+    </div>
+
+    <!-- BOOKINGS -->
+    <div id="bookingsSection" class="panel-section" style="display:none;">
+      <div class="card">
+        <h2>Patient Appointments</h2>
+        <ul id="bookingList"></ul>
+      </div>
+    </div>
+
+    <!-- GRAPH -->
+    <div id="graphSection" class="panel-section" style="display:none;">
+      <div class="card">
+        <h2>Daily Booking Graph</h2>
+        <canvas id="bookingChart"></canvas>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<script>
+
+/* =====================================
+   RECEPTIONIST ACCESS PROTECTION
+===================================== */
+
+const patientLogged =
+localStorage.getItem("patientName");
+
+const doctorLogged =
+localStorage.getItem("doctorName");
+
+/* If patient opens receptionist dashboard */
+if(patientLogged && !doctorLogged){
+   window.location.href="patientDashboard.html";
+}
+
+</script>
+<script src="main.js"></script>
+</body>
+</html>
